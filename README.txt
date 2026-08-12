@@ -1,1 +1,1 @@
-luyanda932.github.io/SimonGame
+https://luyanda932.github.io/SimonGame/
